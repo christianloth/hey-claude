@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+logs/*.log
+logs/*.db
+models/*.ppn
+models/*.onnx
+models/*.tflite
+workspace/
+.idea/
+.DS_Store
+*.shortcut

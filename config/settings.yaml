@@ -1,0 +1,16 @@
+wake_word_model:   hey_jarvis          # pre-trained: alexa, hey_mycroft, hey_jarvis, hey_rhasspy
+                                       # or path to custom .onnx model: models/hey_claude.onnx
+workspace_dir:     ~/Documents/Programs/hey-claude/workspace
+
+whisper_model:     base.en          # tiny.en / base.en / small.en
+tts_engine:        say              # say | kokoro (kokoro requires ~1.6GB model download on first use)
+
+api_port:          8080
+api_host:          "127.0.0.1"      # localhost only -- ngrok handles external access
+
+max_turns:         15
+permission_mode:   bypassPermissions   # match your Claude Code CLI setting
+
+log_level:         INFO
+job_timeout_secs:  300
+job_retention_days: 7
